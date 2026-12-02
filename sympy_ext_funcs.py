@@ -15455,7 +15455,6 @@ SYMPY_EXT_CONSTS = {
     "سيمبي_ريبلاسيمينت": "sympy.utilities.matchpy_connector.ReplacementInfo.replacement",
     "سيمبي_ريبلاسيمينتس": "sympy.parsing.mathematica.MathematicaParser.REPLACEMENTS",
     "سيمبي_ريتورن_افتراضي_افتراضات": "sympy.codegen.algorithms.Return.default_assumptions",
-    "سيمبي_ريتورن_ريتورن": "sympy.codegen.algorithms.Return.return",
     "سيمبي_ريتورن_قيمة": "sympy.codegen.fnodes.FortranReturn.return_value",
     "سيمبي_ريتورن_نوع": "sympy.codegen.FunctionPrototype.return_type",
     "سيمبي_ريجولار_بوليجون_افتراضي_افتراضات": "sympy.RegularPolygon.default_assumptions",
